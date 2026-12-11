@@ -209,6 +209,7 @@ export const modules: Module[] = [
 		'resilience/database',
 		'web/db-index',
 		'web/transaction',
+		'web/idempotency',
 		'web/oltp-olap',
 		'web/replication',
 		'web/cache'

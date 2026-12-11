@@ -390,6 +390,9 @@ result) instead of a full language course.
       million rows with and without an index and race the two.
 - [x] **Database transactions**. A payment either fully happens or not at all. Stage: move
       money between two accounts, crash halfway, and see the money vanish without a transaction.
+- [x] **Idempotency and safe retries**. A lost reply makes the app retry a payment, and an
+      idempotency key stops the retry from charging twice. Stage: pay with the first reply dropped,
+      retry with and without a key, and compare the bank statement.
 - [x] **OLTP and OLAP**. The app database handles many small quick writes, while the analytics
       side reads huge amounts to answer big questions. Row versus column storage, the data
       warehouse, and the nightly ETL copy. Stage: orders pour into the app database, a big question

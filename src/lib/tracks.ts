@@ -159,6 +159,7 @@ const GENERAL: { id: string; en: string; keys: string[] }[] = [
 			'resilience/database',
 			'web/db-index',
 			'web/transaction',
+			'web/idempotency',
 			'web/oltp-olap',
 			'web/replication',
 			'web/cache'
