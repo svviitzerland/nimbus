@@ -425,8 +425,8 @@ Rent servers, spread them worldwide, automate every release. DevOps lives here b
   data was lost since then.
 - **Storage**. [x] Storage types, [x] Databases.
 - **Capacity**. [x] Ingress and egress, [x] Bandwidth and throughput, [x] Bottleneck.
-- **Scaling**. [x] Reverse proxy, [x] Load balancer, [x] Scaling, [x] Auto scaling,
-  [x] Caching and CDN.
+- **Scaling**. [x] Reverse proxy, [x] Load balancer, [x] Rate limiting, [x] Scaling,
+  [x] Auto scaling, [x] Caching and CDN.
 - **Cloud Networking**. [x] Private networks, [x] Firewalls, [x] Identity and Access,
   [x] Shared responsibility.
 - **Containers and Serverless**. [x] Containers, [x] Microservices, [x] Serverless.
@@ -737,6 +737,9 @@ Serve many users at once without falling over.
       right backend, hiding them. Stage: requests hit the proxy, which routes by path.
 - [x] **Load balancer**. Spread requests across identical servers, skipping unhealthy ones. Stage:
       overload one server, add a balancer plus servers, then kill one and watch it route around.
+- [x] **Rate limiting**. Each client gets a token bucket, and requests over the limit get 429 Too
+      Many Requests with Retry-After. Stage: flood the API with a bot, with and without a limit, and
+      see whether a normal visitor still gets 200 OK.
 - [x] **Scaling**. Vertical (a bigger machine) versus horizontal (more machines), and the trade
       offs. Stage: a growing workload; upgrade one box versus add more boxes.
 - [x] **Auto scaling**. Add and remove capacity automatically as demand rises and falls. Stage: a

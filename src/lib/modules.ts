@@ -239,6 +239,7 @@ export const modules: Module[] = [
 	m('scale', 'Scaling', 'Scaling', [
 		'traffic/reverse-proxy',
 		'traffic/load-balancer',
+		'web/rate-limit',
 		'traffic/scaling',
 		'traffic/auto-scaling',
 		'traffic/cdn'

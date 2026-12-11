@@ -123,6 +123,15 @@ Links verified June 2026.
 - **Load balancer.** Cloudflare
   [What is load balancing](https://www.cloudflare.com/learning/performance/what-is-load-balancing/),
   which also covers skipping a failed server.
+- **Rate limiting.** IETF [RFC 6585](https://www.rfc-editor.org/rfc/rfc6585.html) for
+  429 Too Many Requests, MDN
+  [429](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429) and
+  [Retry-After](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After),
+  and AWS API Gateway
+  [request throttling](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html)
+  for the token bucket. Compared with GitHub's
+  [REST API rate limits](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api).
+  Bucket size, refill rate, and server capacity in the lesson are simplified teaching values.
 - **Scaling** and **Auto scaling.** AWS Well-Architected
   [Performance Efficiency pillar](https://docs.aws.amazon.com/wellarchitected/latest/performance-efficiency-pillar/welcome.html),
   compared with each provider's auto scaling docs.

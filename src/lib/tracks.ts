@@ -226,6 +226,7 @@ const GENERAL: { id: string; en: string; keys: string[] }[] = [
 			'network/qos',
 			'traffic/reverse-proxy',
 			'traffic/load-balancer',
+			'web/rate-limit',
 			'traffic/scaling',
 			'traffic/auto-scaling',
 			'traffic/cdn',
