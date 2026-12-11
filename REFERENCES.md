@@ -165,6 +165,13 @@ Links verified June 2026.
 - **Microservices.** AWS
   [Monolithic vs microservices architecture](https://aws.amazon.com/compare/the-difference-between-monolithic-and-microservices-architecture/),
   on splitting one app into small services that each do one job and talk over APIs.
+- **Pub/sub and events.** Google Cloud
+  [Pub/Sub overview](https://cloud.google.com/pubsub/docs/overview) and
+  [subscription overview](https://cloud.google.com/pubsub/docs/subscription-overview), for topics,
+  a copy per subscription, at least once delivery, and new subscriptions receiving only later
+  messages. Compared with AWS
+  [What is pub/sub messaging](https://aws.amazon.com/what-is/pub-sub-messaging/). Timings in the
+  lesson are simplified teaching values.
 - **Serverless.** AWS [What is Lambda](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
   and the [product page](https://aws.amazon.com/lambda/).
 - **Monitoring.** AWS Well-Architected

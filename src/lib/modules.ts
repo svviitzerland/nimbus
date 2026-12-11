@@ -200,7 +200,8 @@ export const modules: Module[] = [
 		'web/auth',
 		'web/backend-frameworks',
 		'web/config-secrets',
-		'web/jobs'
+		'web/jobs',
+		'web/pubsub'
 	]),
 	m('database', 'Database', 'Database', [
 		'web/sql',

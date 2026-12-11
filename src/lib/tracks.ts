@@ -146,7 +146,8 @@ const GENERAL: { id: string; en: string; keys: string[] }[] = [
 			'web/auth',
 			'web/backend-frameworks',
 			'web/config-secrets',
-			'web/jobs'
+			'web/jobs',
+			'web/pubsub'
 		]
 	},
 	{

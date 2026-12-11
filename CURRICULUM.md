@@ -374,6 +374,10 @@ result) instead of a full language course.
 - [x] **Queues and background jobs**. Slow work like sending email or resizing photos goes to a
       queue so the visitor does not wait. Stage: checkout with and without a queue and compare how
       long the visitor waits.
+- [x] **Pub/sub and events**. The backend publishes one order event to a topic, and every
+      subscribing service (email, stock, analytics) gets its own copy. Stage: place orders with
+      direct calls and with a topic, turn a service off and back on to watch it catch up, and add
+      a new subscriber without touching the backend.
 
 ## Database
 
