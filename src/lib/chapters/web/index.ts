@@ -21,6 +21,7 @@ import { auth } from './auth';
 import { backendFrameworks } from './backend-frameworks';
 import { configSecrets } from './config-secrets';
 import { jobs } from './jobs';
+import { pubsub } from './pubsub';
 import { sql } from './sql';
 import { sqlCommands } from './sql-commands';
 import { relations } from './relations';
@@ -65,6 +66,7 @@ export const webChapter: Chapter = {
 		backendFrameworks,
 		configSecrets,
 		jobs,
+		pubsub,
 		sql,
 		sqlCommands,
 		relations,
@@ -102,6 +104,7 @@ export const webChapter: Chapter = {
 				'<b>Framework backend</b>',
 				'<b>Config dan rahasia</b>',
 				'<b>Queue dan background job</b>',
+				'<b>Pub/sub dan event</b>',
 				'<b>Apa itu SQL</b>',
 				'<b>Jenis perintah SQL</b>',
 				'<b>Relasi dan JOIN</b>',
@@ -141,6 +144,7 @@ export const webChapter: Chapter = {
 				'<b>Backend frameworks</b>',
 				'<b>Config and secrets</b>',
 				'<b>Queues and background jobs</b>',
+				'<b>Pub/sub and events</b>',
 				'<b>What is SQL</b>',
 				'<b>Kinds of SQL commands</b>',
 				'<b>Relations and JOIN</b>',
