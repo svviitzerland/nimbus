@@ -5,6 +5,21 @@ All notable changes to Nimbus are documented here. The format is based on
 [Semantic Versioning](https://semver.org), and entries below this point are generated
 automatically from [Conventional Commits](https://www.conventionalcommits.org).
 
+## [0.0.5](https://github.com/svviitzerland/nimbus/compare/v0.0.4...v0.0.5) (2026-12-22)
+
+
+### Features
+
+* add sitemap, page descriptions and a social preview image ([6053fa5](https://github.com/svviitzerland/nimbus/commit/6053fa59f00c4ecd78b0dc70568955a9c72ab5c1))
+* **web:** add idempotency and safe retries lesson ([#33](https://github.com/svviitzerland/nimbus/issues/33)) ([d7dbf0c](https://github.com/svviitzerland/nimbus/commit/d7dbf0c43cba97a187f6a5357a0c903e5002810e))
+* **web:** add pub/sub and events lesson ([#32](https://github.com/svviitzerland/nimbus/issues/32)) ([8f9badb](https://github.com/svviitzerland/nimbus/commit/8f9badbc45d497c53e35165baf5ee0a44f70235e))
+* **web:** add rate limiting lesson ([#34](https://github.com/svviitzerland/nimbus/issues/34)) ([0038d6c](https://github.com/svviitzerland/nimbus/commit/0038d6c8379a7c7a6d973bd8372e248b5e60ac5e))
+
+
+### Bug Fixes
+
+* fit track selection on desktop and prevent clipped menu hover ([47ec5fe](https://github.com/svviitzerland/nimbus/commit/47ec5feb70b9ef89aebd4bc0f5e8f28c8a76a02c))
+
 ## [0.0.4](https://github.com/svviitzerland/nimbus/compare/v0.0.3...v0.0.4) (2026-11-08)
 
 
