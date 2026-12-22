@@ -13,7 +13,34 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: googleapis/release-please-action@v4
+        id: release
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
+
+      # release-please lists the changes but not the people. Ask GitHub who contributed since the
+      # previous release and add that to the notes, with first time contributors called out.
+      - name: Credit contributors in the release notes
+        if: ${{ steps.release.outputs.release_created }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.release.outputs.tag_name }}
+        run: |
+          previous=$(gh api "repos/$GITHUB_REPOSITORY/releases" --jq "[.[].tag_name | select(. != \"$TAG\")][0] // empty")
+          args=(-f "tag_name=$TAG")
+          if [ -n "$previous" ]; then args+=(-f "previous_tag_name=$previous"); fi
+          gh api "repos/$GITHUB_REPOSITORY/releases/generate-notes" "${args[@]}" --jq .body > generated.md
+
+          {
+            gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json body --jq .body
+            people=$(grep -oE 'by @[A-Za-z0-9-]+' generated.md | sed 's/^by //' | grep -v '^@github-actions$' | sort -u | paste -sd ' ' - | sed 's/ /, /g' || true)
+            if [ -n "$people" ]; then
+              printf '\n\n### Contributors\n\n%s\n' "$people"
+            fi
+            if grep -q '^## New Contributors' generated.md; then
+              printf '\n\n### New Contributors\n\n'
+              sed -n '/^## New Contributors/,/^\*\*Full Changelog/p' generated.md | grep '^\* '
+            fi
+          } > notes.md
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file notes.md
