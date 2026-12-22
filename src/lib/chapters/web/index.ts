@@ -27,6 +27,7 @@ import { sqlCommands } from './sql-commands';
 import { relations } from './relations';
 import { dbIndex } from './db-index';
 import { transaction } from './transaction';
+import { idempotency } from './idempotency';
 import { oltpOlap } from './oltp-olap';
 import { replication } from './replication';
 import { cache } from './cache';
@@ -72,6 +73,7 @@ export const webChapter: Chapter = {
 		relations,
 		dbIndex,
 		transaction,
+		idempotency,
 		oltpOlap,
 		replication,
 		cache,
@@ -110,6 +112,7 @@ export const webChapter: Chapter = {
 				'<b>Relasi dan JOIN</b>',
 				'<b>Index database</b>',
 				'<b>Transaksi database</b>',
+				'<b>Idempotency dan retry yang aman</b>',
 				'<b>OLTP dan OLAP</b>',
 				'<b>Replikasi dan sharding</b>',
 				'<b>Caching dan Redis</b>',
@@ -150,6 +153,7 @@ export const webChapter: Chapter = {
 				'<b>Relations and JOIN</b>',
 				'<b>Database indexes</b>',
 				'<b>Database transactions</b>',
+				'<b>Idempotency and safe retries</b>',
 				'<b>OLTP and OLAP</b>',
 				'<b>Replication and sharding</b>',
 				'<b>Caching and Redis</b>',
