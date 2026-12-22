@@ -8,6 +8,8 @@
 	import { path } from '$lib/path.svelte';
 	import type { LessonRef } from '$lib/tracks';
 	import SpeechBubble from '$lib/components/SpeechBubble.svelte';
+	import Seo from '$lib/components/Seo.svelte';
+	import { plainText } from '$lib/site';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
@@ -206,9 +208,11 @@
 	}
 </script>
 
-<svelte:head>
-	<title>Nimbus: {text.title}</title>
-</svelte:head>
+<Seo
+	title="Nimbus: {text.title}"
+	description={plainText(text.intro[0] ?? text.title)}
+	path="/{data.chapterId}/{data.lessonId}"
+/>
 
 <svelte:window onkeydown={onKey} />
 

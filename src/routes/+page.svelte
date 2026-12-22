@@ -8,6 +8,7 @@
 	import ThemeToggle from '$lib/components/ThemeToggle.svelte';
 	import GitHubLink from '$lib/components/GitHubLink.svelte';
 	import Nim from '$lib/components/Nim.svelte';
+	import Seo from '$lib/components/Seo.svelte';
 	import TrackPicker from '$lib/components/TrackPicker.svelte';
 	import { path } from '$lib/path.svelte';
 	import type { Track } from '$lib/tracks';
@@ -97,13 +98,12 @@
 	];
 </script>
 
-<svelte:head>
-	<title
-		>{$lang === 'id'
-			? 'Nimbus, belajar teknologi sambil main'
-			: 'Nimbus, learn tech by playing'}</title
-	>
-</svelte:head>
+<Seo
+	title={$lang === 'id' ? 'Nimbus, belajar teknologi sambil main' : 'Nimbus, learn tech by playing'}
+	description={$lang === 'id'
+		? 'Belajar jaringan, web, cloud, keamanan dan AI dari nol lewat pelajaran interaktif yang terasa seperti game. Gratis, open source, tanpa daftar.'
+		: 'Learn networking, the web, cloud, security and AI from zero through interactive lessons that feel like a game. Free, open source, no sign up.'}
+/>
 
 <svelte:window onkeydown={onKey} />
 
