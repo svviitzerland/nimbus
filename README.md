@@ -41,10 +41,10 @@ finished in one track counts in every other track that has it.
 | Track              | What you learn                                                                                   | Lessons |
 | ------------------ | ------------------------------------------------------------------------------------------------ | ------: |
 | **Dari Nol**       | Everything below in one story, from the computer itself to the crossroads where you pick a track |     201 |
-| **Jaringan**       | IP, DNS, routing, Wi Fi, VPN, and a router lab on MikroTik or Cisco                              |      46 |
-| **Web**            | HTTP, HTML, CSS, JavaScript, frameworks, backends and APIs, databases, Git, going live           |      60 |
+| **Jaringan**       | IP, DNS, routing, Wi Fi, VPN, and a router lab on MikroTik or Cisco                              |      49 |
+| **Web**            | HTTP, HTML, CSS, JavaScript, frameworks, backends and APIs, databases, Git, going live           |      62 |
 | **Cloud & DevOps** | Servers, Linux, regions, scaling, containers, CI/CD, monitoring, and the AWS, GCP, Azure branch  |      63 |
-| **Keamanan**       | How attackers think, passwords and keys, TLS, common attacks, detection, ethical hacking         |      63 |
+| **Keamanan**       | How attackers think, passwords and keys, TLS, common attacks, detection, ethical hacking         |      64 |
 | **AI & ML**        | Data and training, neural networks, LLMs, embeddings and RAG, agents, using AI safely            |      28 |
 
 The full roadmap, lesson by lesson, lives in [CURRICULUM.md](./CURRICULUM.md).

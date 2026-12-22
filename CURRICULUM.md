@@ -283,17 +283,17 @@ other option), and opening any of its lessons switches to it. The choice is stor
 A simulated Cisco IOS with its real modes (user EXEC, enable, configure, interface), abbreviations,
 and error messages, on the same nimbus office.
 
-- [ ] **What is Cisco**. Cisco and IOS, the modes, physical interfaces versus logical ports.
+- [x] **What is Cisco**. Cisco and IOS, the modes, physical interfaces versus logical ports.
       Stage: set the hostname, `show ip interface brief`, save the config.
-- [ ] **Interfaces and DHCP pools**. Address the LAN interface, `no shutdown`, and a DHCP pool so
+- [x] **Interfaces and DHCP pools**. Address the LAN interface, `no shutdown`, and a DHCP pool so
       the office laptops get addresses.
-- [ ] **NAT overload**. Inside and outside interfaces and one rule that lets the whole office share
+- [x] **NAT overload**. Inside and outside interfaces and one rule that lets the whole office share
       one public address.
-- [ ] **Access control lists**. Standard versus extended ACLs, first match wins, the implicit deny,
+- [x] **Access control lists**. Standard versus extended ACLs, first match wins, the implicit deny,
       and locking remote admin to the admin laptop.
-- [ ] **VLANs and trunks**. On a Cisco switch, VLANs per team, access ports, and a trunk to the
+- [x] **VLANs and trunks**. On a Cisco switch, VLANs per team, access ports, and a trunk to the
       router.
-- [ ] **SSH and enable secret**. Lock the device down with an enable secret, RSA keys, local users,
+- [x] **SSH and enable secret**. Lock the device down with an enable secret, RSA keys, local users,
       and SSH only on the vty lines, and why Telnet is unsafe.
 
 ## Troubleshooting
@@ -420,7 +420,7 @@ Rent servers, spread them worldwide, automate every release. DevOps lives here b
 
 - **Cloud**. [x] Virtual machine, [x] Cloud, [x] Remote access, [x] Cloud services, [x] Region.
 - **Resilience**. [x] Availability Zone, [x] Failover, plus
-  [ ] **Backup and recovery**. Copies kept elsewhere, and the 3 2 1 rule (three copies, two kinds
+  [x] **Backup and recovery**. Copies kept elsewhere, and the 3 2 1 rule (three copies, two kinds
   of storage, one off site). Stage: a server dies, restore from yesterday's backup and see what
   data was lost since then.
 - **Storage**. [x] Storage types, [x] Databases.
@@ -846,7 +846,7 @@ wearing different names, plus what is unique to each.
 
 ## Learning audit and new experiments, November 2026
 
-Nimbus now contains 195 lessons in 47 modules and six track choices. The picker separates a
+Nimbus now contains 205 lessons in 47 modules and six track choices. The picker separates a
 complete From Zero path from five subject paths. Shared progress still follows the lesson, not
 its track. Security now includes code, Linux, HTTP, forms, authentication, and SQL foundations
 before its application security experiments. Network and Web include IP and DNS foundations.
