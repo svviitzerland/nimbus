@@ -114,10 +114,10 @@ text>')`. Soon ids are unique across all modules. `basecamp` modules are shared 
   (How a Computer Works, How a Computer Understands Code, Client and Server, Developer Tools,
   Network Essentials).
 - **Tracks** (`src/lib/tracks.ts`) line modules up for one goal, Basecamp first. Today there are
-  General (`Dari Nol`), Network, Web, Cloud & DevOps, Security, and AI & ML. A lesson is written
+  General (`From Zero`), Network, Web, Cloud & DevOps, Security, and AI & ML. A lesson is written
   once and can sit in many modules and tracks. Progress is keyed by `chapter/lesson`, so finishing
   it anywhere counts everywhere.
-- **Dari Nol** (`general`) blends every lesson of every track into one path of chapters (Bab),
+- **From Zero** (`general`) blends every lesson of every track into one path of chapters (Bab),
   listed by key in `GENERAL` in `tracks.ts`, and ends at the **Crossroads** (`capstone/crossroads`)
   where the learner branches into one track. Every module item must appear there exactly once,
   except `branch` modules (the cloud providers, which only close the Cloud & DevOps track);

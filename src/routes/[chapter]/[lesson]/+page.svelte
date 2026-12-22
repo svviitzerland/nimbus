@@ -209,8 +209,9 @@
 </script>
 
 <Seo
-	title="Nimbus: {text.title}"
-	description={plainText(text.intro[0] ?? text.title)}
+	title="Nimbus: {lesson.text.en.title}"
+	tabTitle="Nimbus: {text.title}"
+	description={plainText(lesson.text.en.intro[0] ?? lesson.text.en.title)}
 	path="/{data.chapterId}/{data.lessonId}"
 />
 

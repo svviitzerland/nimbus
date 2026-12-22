@@ -5,7 +5,7 @@
 **Learn the technology behind the internet by playing.**
 
 From what is inside a laptop to running your own router, shipping a website, and building with AI.
-Starting from absolute zero, in Bahasa Indonesia and English.
+Starting from absolute zero, in Indonesian and English.
 
 ### [Play Nimbus](https://nimbus.farhanaulianda.my.id)
 
@@ -16,7 +16,7 @@ Starting from absolute zero, in Bahasa Indonesia and English.
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
   <img alt="Bun" src="https://img.shields.io/badge/Bun-000000?style=flat&logo=bun&logoColor=white" />
   <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-3A9C64?style=flat" />
-  <img alt="Bilingual" src="https://img.shields.io/badge/Bahasa-ID_%26_EN-DD9E36?style=flat" />
+  <img alt="Bilingual" src="https://img.shields.io/badge/Languages-ID_%26_EN-DD9E36?style=flat" />
 </p>
 
 </div>
@@ -40,11 +40,11 @@ finished in one track counts in every other track that has it.
 
 | Track              | What you learn                                                                                   | Lessons |
 | ------------------ | ------------------------------------------------------------------------------------------------ | ------: |
-| **Dari Nol**       | Everything below in one story, from the computer itself to the crossroads where you pick a track |     204 |
-| **Jaringan**       | IP, DNS, routing, Wi Fi, VPN, and a router lab on MikroTik or Cisco                              |      46 |
+| **From Zero**      | Everything below in one story, from the computer itself to the crossroads where you pick a track |     204 |
+| **Network**        | IP, DNS, routing, Wi Fi, VPN, and a router lab on MikroTik or Cisco                              |      46 |
 | **Web**            | HTTP, HTML, CSS, JavaScript, frameworks, backends and APIs, databases, Git, going live           |      62 |
 | **Cloud & DevOps** | Servers, Linux, regions, scaling, containers, CI/CD, monitoring, and the AWS, GCP, Azure branch  |      64 |
-| **Keamanan**       | How attackers think, passwords and keys, TLS, common attacks, detection, ethical hacking         |      63 |
+| **Security**       | How attackers think, passwords and keys, TLS, common attacks, detection, ethical hacking         |      63 |
 | **AI & ML**        | Data and training, neural networks, LLMs, embeddings and RAG, agents, using AI safely            |      28 |
 
 The full roadmap, lesson by lesson, lives in [CURRICULUM.md](./CURRICULUM.md).
@@ -55,7 +55,7 @@ The full roadmap, lesson by lesson, lives in [CURRICULUM.md](./CURRICULUM.md).
   or break and repair a simulated service. Nim explains the effect of your action.
 - **Explained from zero.** Introduce the concept and its parts before using them. Labels name the
   actual component or operation, with examples that show how it works.
-- **Cara ingat.** Every lesson has a short memory cue about the mechanism, marked with a green tag.
+- **Memory cue.** Every lesson has a short memory cue about the mechanism, marked with a green tag.
 - **Cross links, not detours.** When a lesson touches another subject, Nim shows a chip you can tap.
   Jump there and Nim brings you back to the exact line you left.
 - **Real people, real stories.** Babbage, Ada Lovelace, Turing, Grace Hopper, the moth in the logbook,
@@ -88,7 +88,7 @@ src/lib/chapters/     the content, one folder per lesson
 src/lib/components/   shared UI (Nim, the dialogue dock, Guide, phone, laptop, server)
   stages/             one interactive picture per lesson
 src/lib/modules.ts    topics, each an ordered list of lessons
-src/lib/tracks.ts     tracks built from modules, plus the Dari Nol story order
+src/lib/tracks.ts     tracks built from modules, plus the From Zero story order
 src/routes/           thin pages around it all
 ```
 

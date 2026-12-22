@@ -21,16 +21,16 @@ Two layers, both in code.
 
 Four rules hold everything together.
 
-1. **Only Dari Nol starts at the computer itself.** A topic track goes straight to its subject
+1. **Only From Zero starts at the computer itself.** A topic track goes straight to its subject
    and opens with only the few foundations it truly needs (Client and Server for everyone, the
    Code module for Web, Network Essentials for Cloud and Security). The story of computers and
-   what is inside one live in Dari Nol.
+   what is inside one live in From Zero.
 2. **Done once, done everywhere.** Progress is keyed by lesson, so Firewall finished in the Network
    track is already ticked in Security and Cloud.
 3. **Cross links instead of forced detours.** When a lesson touches another subject, Nim drops a
    chip like `[[HTTPS|security:tls]]`. The learner can jump now (and Nim brings them back to the
    same beat) or keep going and meet it later in their own track.
-4. **Dari Nol (General) is the safe default.** For someone who does not know where to start, it
+4. **From Zero (General) is the safe default.** For someone who does not know where to start, it
    covers every lesson of every track in one blended path, so nothing is missed.
 
 ## Scope, compared with roadmap.sh
@@ -72,14 +72,14 @@ learning. The AI & ML track teaches them as nested modules, from the outside in.
 
 | Track                   | For someone who                                 | Basecamp                              | Then                                                                                                                             |
 | ----------------------- | ----------------------------------------------- | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| **Dari Nol** (General)  | Does not know where to start                    | Everything                            | Every subject once, in order                                                                                                     |
-| **Jaringan** (Network)  | Wants to know how data moves, or runs a network | Client and Server                     | Network basics, addressing, routing and protocols, capacity, network security, network lab (MikroTik or Cisco), troubleshooting  |
+| **From Zero** (General) | Does not know where to start                    | Everything                            | Every subject once, in order                                                                                                     |
+| **Network**             | Wants to know how data moves, or runs a network | Client and Server                     | Network basics, addressing, routing and protocols, capacity, network security, network lab (MikroTik or Cisco), troubleshooting  |
 | **Web**                 | Wants to build websites and apps                | Code, Client and Server               | How the web works, frontend, design, frameworks, backend, database, deploy, mobile                                               |
 | **Cloud & DevOps**      | Wants to run apps on rented servers             | Client and Server, Network Essentials | Cloud, resilience, storage, capacity, scaling, cloud networking, containers and serverless, Linux, DevOps, operations, providers |
-| **Keamanan** (Security) | Wants to protect systems and data               | Client and Server, Network Essentials | Security basics, identity, cryptography, attacks, defense, ethical hacking                                                       |
+| **Security**            | Wants to protect systems and data               | Client and Server, Network Essentials | Security basics, identity, cryptography, attacks, defense, ethical hacking                                                       |
 | **AI & ML**             | Wants to know how machines learn                | Client and Server                     | AI basics, machine learning, deep learning, generative AI, AI in practice                                                        |
 
-**Dari Nol covers everything.** It is not a sixth subject, it is every lesson of every track in
+**From Zero covers everything.** It is not a sixth subject, it is every lesson of every track in
 one blended path, grouped into chapters (Bab) by what is easiest to learn next rather than by
 subject. A learner who follows it never has to choose, and meets HTML right after learning what a
 server is, the router lab right after networking, and AI once data and the cloud are familiar. The order
@@ -163,7 +163,7 @@ Shipped in Chapter 1. [x] Server, [x] Request journey, [x] Port.
 Shipped in Chapters 1 and 7. [x] CLI vs GUI, [x] Version control (Git), [x] Git is not GitHub,
 [x] Not only GitHub, [x] Branches and merge conflicts, [x] Pull requests and code review.
 
-## Network Essentials (Dasar Jaringan)
+## Network Essentials
 
 A short version of the network track for Cloud and Security learners.
 
@@ -177,7 +177,7 @@ A short version of the network track for Cloud and Security learners.
 How data moves, from the cable in the wall to the router in an office. Follows the networking parts
 of the roadmap.sh Cyber Security and DevOps roadmaps, plus a hands on router lab.
 
-## Network Basics (Dasar Jaringan)
+## Network Basics
 
 - [x] **LAN, WAN, and the internet**. A home or office is a LAN, a city of offices linked together
       is a WAN, and the internet is a network of networks. Stage: zoom out from one room to a
@@ -235,7 +235,7 @@ of the roadmap.sh Cyber Security and DevOps roadmaps, plus a hands on router lab
       and make downloads wait. Stage: a busy office line with a call, a game, and a big download;
       turn on QoS and the call stops stuttering.
 
-## Network Security (Keamanan Jaringan)
+## Network Security
 
 - [x] **Private networks and subnets**, [x] **Firewalls** (Chapter 6).
 - [x] **What is a VPN**. A VPN wraps your traffic in an encrypted tunnel to another network,
@@ -245,7 +245,7 @@ of the roadmap.sh Cyber Security and DevOps roadmaps, plus a hands on router lab
       WiFi is risky. Stage: set up a home router, compare an open, a WPA2, and a WPA3 network from a
       snooper's laptop.
 
-## Network Lab (Lab Jaringan)
+## Network Lab
 
 A simulated router, so the learner configures a real looking device without owning one. The lab
 opens with a choice of gear, because the ideas are the same everywhere and only the commands
@@ -491,7 +491,7 @@ Most servers run Linux and are driven from a terminal, so this builds on CLI vs 
 How attackers think, how data is locked, and how systems are kept safe. Follows the roadmap.sh
 Cyber Security roadmap, always from the defender's side.
 
-## Security Basics (Dasar Keamanan)
+## Security Basics
 
 - [x] **The CIA triad**. The CIA triad, keep data secret, unchanged, and reachable,
       and every attack breaks at least one. Stage: sort real incidents (a leak, a defaced site, a
@@ -644,7 +644,7 @@ Data Scientist roadmaps at concept level, no maths beyond what a picture can sho
 # The shipped core chapters (Konsep Inti)
 
 The chapters as they were first built. Their lessons now live inside the modules and tracks above
-(Dari Nol keeps their relative order), so this section is the detailed record of each one.
+(From Zero keeps their relative order), so this section is the detailed record of each one.
 
 Provider neutral. The "why and how" that everything else builds on. **All shipped and playable.**
 
@@ -754,7 +754,7 @@ Serve many users at once without falling over.
 - [x] **Caching and CDN**. Keep a copy close to users to skip the long trip. Stage: a far origin
       versus a nearby edge, toggled on a world map, tying back to latency.
 
-## Chapter 6: Networking & Security (Jaringan & Keamanan) [shipped]
+## Chapter 6: Networking & Security [shipped]
 
 How everything connects, is addressed, isolated, and kept safe.
 
@@ -815,7 +815,7 @@ The ways to run code, and running it well without overpaying.
 
 ## Crossroads and the provider branch (Persimpangan) [shipped]
 
-- [x] **Crossroads**. The last stop of Dari Nol. With the big map in hand, the learner taps a
+- [x] **Crossroads**. The last stop of From Zero. With the big map in hand, the learner taps a
       branch (Network, Web, Cloud & DevOps, Security, or AI & ML), hears what is deeper inside it,
       and steps in. The pick becomes their track. Stage: the branch cards with progress per branch.
 - [x] **Pick a provider**. The last stop of the Cloud & DevOps track only. Choose AWS, Google Cloud,
@@ -823,7 +823,7 @@ The ways to run code, and running it well without overpaying.
 
 # Provider branch (Cabang Provider, inside Cloud & DevOps) [planned]
 
-A branch at the end of the Cloud & DevOps track, not part of Dari Nol. Each provider re applies the
+A branch at the end of the Cloud & DevOps track, not part of From Zero. Each provider re applies the
 cloud concepts using that provider's real services, side by side so the learner sees the same idea
 wearing different names, plus what is unique to each.
 
