@@ -45,7 +45,7 @@ Keep existing lessons reusable rather than creating duplicates for each path.
 
 Support both the General path and specialist paths.
 
-- **General, Dari Nol.** Build from basic concepts in an order that assumes no previous experience.
+- **General, From Zero.** Build from basic concepts in an order that assumes no previous experience.
 - **Specialist paths.** Develop depth in a subject while including the foundations it requires.
 
 Introduce prerequisites before depending on them. Explain new terms before asking learners to use

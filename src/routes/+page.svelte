@@ -99,10 +99,11 @@
 </script>
 
 <Seo
-	title={$lang === 'id' ? 'Nimbus, belajar teknologi sambil main' : 'Nimbus, learn tech by playing'}
-	description={$lang === 'id'
-		? 'Belajar jaringan, web, cloud, keamanan dan AI dari nol lewat pelajaran interaktif yang terasa seperti game. Gratis, open source, tanpa daftar.'
-		: 'Learn networking, the web, cloud, security and AI from zero through interactive lessons that feel like a game. Free, open source, no sign up.'}
+	title="Nimbus, learn tech by playing"
+	tabTitle={$lang === 'id'
+		? 'Nimbus, belajar teknologi sambil main'
+		: 'Nimbus, learn tech by playing'}
+	description="Learn networking, the web, cloud, security and AI from zero through interactive lessons that feel like a game. Free, open source, no sign up."
 />
 
 <svelte:window onkeydown={onKey} />
