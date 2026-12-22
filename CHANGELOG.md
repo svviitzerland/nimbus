@@ -5,6 +5,14 @@ All notable changes to Nimbus are documented here. The format is based on
 [Semantic Versioning](https://semver.org), and entries below this point are generated
 automatically from [Conventional Commits](https://www.conventionalcommits.org).
 
+## [0.0.6](https://github.com/svviitzerland/nimbus/compare/v0.0.5...v0.0.6) (2026-12-22)
+
+
+### Bug Fixes
+
+* keep the docs and link previews in English only ([30f8d05](https://github.com/svviitzerland/nimbus/commit/30f8d05ceb75babd5f643b55b489cc6daae0bd83))
+* use English on the social preview image ([c9f918c](https://github.com/svviitzerland/nimbus/commit/c9f918cdab4f68d0b35af5f0290a12ad8bcb94e9))
+
 ## [0.0.5](https://github.com/svviitzerland/nimbus/compare/v0.0.4...v0.0.5) (2026-12-22)
 
 
