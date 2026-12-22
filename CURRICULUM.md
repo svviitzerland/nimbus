@@ -856,7 +856,7 @@ wearing different names, plus what is unique to each.
 
 ## Learning audit and new experiments, November 2026
 
-Nimbus now contains 205 lessons in 47 modules and six track choices. The picker separates a
+Nimbus now contains 208 lessons in 47 modules and six track choices. The picker separates a
 complete From Zero path from five subject paths. Shared progress still follows the lesson, not
 its track. Security now includes code, Linux, HTTP, forms, authentication, and SQL foundations
 before its application security experiments. Network and Web include IP and DNS foundations.
