@@ -207,6 +207,21 @@ The Region stage has two views with a toggle (`src/lib/components/stages/RegionS
 Each region stores both `lon/lat` (globe) and `fx/fy/labelPos` (flat). Pins have no focus
 outline (`outline: none`).
 
+## Guestbook
+
+`/guestbook` stores notes in its own D1 database, `nimbus-guestbook`, bound as `GUESTBOOK` (schema in
+`migrations/guestbook/`). A public note stays hidden until approved. A secret note (`private = 1`) is
+only for the maintainer, and the schema refuses to approve it. Notes are untrusted input, so never
+render them with `{@html}` and always bind values in SQL.
+
+For local development, run `bunx wrangler d1 migrations apply nimbus-guestbook --local` once. To review
+notes, run this in the D1 console of the Cloudflare dashboard. Delete a row to reject it.
+
+```sql
+SELECT id, private, name, message FROM guestbook WHERE approved = 0;
+UPDATE guestbook SET approved = 1 WHERE id IN (1, 2);
+```
+
 ## Design rules (non-negotiable)
 
 - **No dashes anywhere.** That means no dashed lines/borders, and no em dash or middle-dot

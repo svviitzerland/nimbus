@@ -6,6 +6,7 @@
 interface D1PreparedStatement {
 	bind(...values: unknown[]): D1PreparedStatement;
 	run(): Promise<{ success: boolean }>;
+	all<T>(): Promise<{ results: T[] }>;
 }
 interface D1Database {
 	prepare(query: string): D1PreparedStatement;
@@ -18,7 +19,11 @@ declare global {
 		// interface PageData {}
 		// interface PageState {}
 		interface Platform {
-			env: { DB: D1Database };
+			env: {
+				DB: D1Database;
+				GUESTBOOK: D1Database;
+				GUESTBOOK_LIMIT?: { limit(options: { key: string }): Promise<{ success: boolean }> };
+			};
 		}
 	}
 }

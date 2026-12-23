@@ -1,8 +1,9 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { lang, setLang } from '$lib/i18n';
 	import ThemeToggle from '$lib/components/ThemeToggle.svelte';
 	import GitHubLink from '$lib/components/GitHubLink.svelte';
+	import GuestbookLink from '$lib/components/GuestbookLink.svelte';
+	import LangToggle from '$lib/components/LangToggle.svelte';
 	import LessonMenu from '$lib/components/LessonMenu.svelte';
 
 	let { children } = $props();
@@ -20,31 +21,10 @@
 			<a href={resolve('/')} class="font-display text-lg font-semibold tracking-tight">Nimbus</a>
 		</div>
 		<div class="flex items-center gap-2 md:gap-3">
+			<GuestbookLink />
 			<GitHubLink />
 			<ThemeToggle />
-			<div
-				class="flex items-center gap-0.5 rounded-full border border-line p-0.5 text-[11px] font-bold backdrop-blur"
-				style="background: var(--header-btn-bg);"
-			>
-				<button
-					onclick={() => setLang('id')}
-					class="rounded-full px-2 py-0.5 transition-colors {$lang === 'id'
-						? 'text-white'
-						: 'text-faint hover:text-ink'}"
-					style={$lang === 'id' ? 'background: var(--toggle-active);' : ''}
-				>
-					ID
-				</button>
-				<button
-					onclick={() => setLang('en')}
-					class="rounded-full px-2 py-0.5 transition-colors {$lang === 'en'
-						? 'text-white'
-						: 'text-faint hover:text-ink'}"
-					style={$lang === 'en' ? 'background: var(--toggle-active);' : ''}
-				>
-					EN
-				</button>
-			</div>
+			<LangToggle />
 		</div>
 	</header>
 

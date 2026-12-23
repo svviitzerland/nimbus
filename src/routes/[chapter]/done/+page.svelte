@@ -40,6 +40,14 @@
 	>
 </svelte:head>
 
+{#snippet invite()}
+	<a
+		href={resolve('/guestbook')}
+		class="mt-5 self-center text-[13px] font-semibold text-brand hover:underline"
+		>{$t.guest.invite}</a
+	>
+{/snippet}
+
 {#if finished}
 	<main class="flex min-h-0 flex-1 flex-col overflow-y-auto">
 		<div
@@ -57,6 +65,7 @@
 			<div class="mt-6">
 				<TrackPicker onpick={pick} current={finished.id} />
 			</div>
+			{@render invite()}
 		</div>
 	</main>
 {:else}
@@ -110,6 +119,7 @@
 					{s.restart}
 				</CallToActionButton>
 			{/if}
+			{@render invite()}
 		</div>
 	</main>
 {/if}

@@ -13,6 +13,20 @@
 			"binding": "DB",
 			"database_name": "nimbus-newsletter",
 			"database_id": "3d9f894f-0de7-4bdc-9e47-b151a3411b8b"
+		},
+		{
+			"binding": "GUESTBOOK",
+			"database_name": "nimbus-guestbook",
+			"database_id": "dc04a9c3-b392-4e11-b222-b249413b083f",
+			"migrations_dir": "migrations/guestbook"
+		}
+	],
+	// At most 3 guestbook notes per minute from one address.
+	"ratelimits": [
+		{
+			"name": "GUESTBOOK_LIMIT",
+			"namespace_id": "1001",
+			"simple": { "limit": 3, "period": 60 }
 		}
 	]
 }
