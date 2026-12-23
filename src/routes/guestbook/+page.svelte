@@ -34,7 +34,14 @@
 	);
 
 	// ---- the board ----
-	type Note = { key: string; name: string | null; message: string; seed: number; pending: boolean };
+	type Note = {
+		key: string;
+		name: string | null;
+		message: string;
+		seed: number;
+		mine: boolean;
+		held: boolean;
+	};
 	type Slot = { x: number; y: number };
 
 	const PAPER = 380; // widest the form gets
@@ -43,6 +50,8 @@
 	let formH = $state(0);
 	let formTop = $state(0);
 	let mine = $state<Note[]>([]);
+	/** The last note is waiting for review instead of being public already. */
+	let held = $state(false);
 	let page = $state(0);
 	let openKey = $state<string | null>(null);
 
@@ -96,7 +105,8 @@
 				name: m.name,
 				message: m.message,
 				seed: m.id,
-				pending: false
+				mine: false,
+				held: false
 			}))
 	]);
 	const placed = $derived(
@@ -257,12 +267,15 @@
 										name: name.trim(),
 										message: message.trim(),
 										seed: mine.length + 7,
-										pending: true
+										mine: true,
+										held: false
 									};
 							status = 'sending';
 							return ({ result }) => {
-								if (result.type === 'success') celebrate(note);
-								else
+								if (result.type === 'success') {
+									held = result.data?.held === true;
+									celebrate(note && { ...note, held });
+								} else
 									status = result.type === 'failure' && result.status === 429 ? 'slow' : 'failed';
 							};
 						}}
@@ -339,7 +352,7 @@
 							role="status"
 						>
 							<p class="font-display text-xl leading-snug">
-								{secret ? $t.guest.thanksSecret : $t.guest.thanks}
+								{secret ? $t.guest.thanksSecret : held ? $t.guest.thanksHeld : $t.guest.thanks}
 							</p>
 							<button
 								onclick={again}
@@ -402,16 +415,17 @@
 			{#each placed as { n, i, slot } (n.key)}
 				<li
 					class="pin"
-					class:flying={status === 'flying' && n.pending && i === 0}
-					data-latest={n.pending && i === 0 ? '' : undefined}
+					class:flying={status === 'flying' && n.mine && i === 0}
+					data-latest={n.mine && i === 0 ? '' : undefined}
 					style={place(slot, n.seed, openKey === n.key)}
 				>
 					<StickyNote
 						name={n.name}
 						message={n.message}
-						color={n.pending ? 0 : n.seed}
+						color={n.mine ? 0 : n.seed}
 						delay={i * 45}
-						pending={n.pending}
+						fresh={n.mine}
+						pending={n.held}
 						open={openKey === n.key}
 						onclick={() => (openKey = openKey === n.key ? null : n.key)}
 					/>

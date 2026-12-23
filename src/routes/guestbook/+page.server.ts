@@ -1,5 +1,6 @@
 import { fail } from '@sveltejs/kit';
 import { MESSAGE_MAX, NAME_MAX, cleanText, type GuestMessage } from '$lib/guestbook';
+import { needsReview } from '$lib/server/moderation';
 import type { Actions, PageServerLoad } from './$types';
 
 // Only approved public notes ever leave the server. Secret notes are read in D1 by the maintainer.
@@ -23,7 +24,7 @@ export const actions: Actions = {
 	default: async ({ request, platform, getClientAddress }) => {
 		const form = await request.formData();
 		// Hidden field that people never see. Bots fill it in, so pretend it worked.
-		if (cleanText(form.get('website'))) return { ok: true };
+		if (cleanText(form.get('website'))) return { held: false };
 
 		const message = cleanText(form.get('message'));
 		const name = cleanText(form.get('name'));
@@ -32,6 +33,7 @@ export const actions: Actions = {
 		}
 		// Anything that is not clearly public stays secret.
 		const secret = form.get('visibility') !== 'public';
+		const held = !secret && needsReview(message, name);
 
 		const env = platform?.env;
 		if (!env?.GUESTBOOK) return fail(503, { reason: 'unavailable' });
@@ -39,14 +41,14 @@ export const actions: Actions = {
 			const allowed = await env.GUESTBOOK_LIMIT?.limit({ key: getClientAddress() });
 			if (allowed && !allowed.success) return fail(429, { reason: 'slow' });
 			await env.GUESTBOOK.prepare(
-				'INSERT INTO guestbook (name, message, private) VALUES (?1, ?2, ?3)'
+				'INSERT INTO guestbook (name, message, private, approved) VALUES (?1, ?2, ?3, ?4)'
 			)
-				.bind(name || null, message, secret ? 1 : 0)
+				.bind(name || null, message, secret ? 1 : 0, secret || held ? 0 : 1)
 				.run();
 		} catch (e) {
 			console.error('guestbook insert failed', e);
 			return fail(503, { reason: 'unavailable' });
 		}
-		return { ok: true };
+		return { held };
 	}
 };

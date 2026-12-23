@@ -8,6 +8,7 @@
 		message,
 		color,
 		delay = 0,
+		fresh = false,
 		pending = false,
 		open = false,
 		onclick
@@ -19,6 +20,8 @@
 		/** Milliseconds before the note lands when the board fills up. */
 		delay?: number;
 		/** Written just now by this visitor. The page animates its flight, so it skips the entrance. */
+		fresh?: boolean;
+		/** Held for review, so only this visitor sees it for now. */
 		pending?: boolean;
 		open?: boolean;
 		onclick?: () => void;
@@ -28,7 +31,7 @@
 <button
 	type="button"
 	class="note c{color % 4}"
-	class:enter={!pending}
+	class:enter={!fresh}
 	class:open
 	style:animation-delay="{delay}ms"
 	aria-expanded={open}

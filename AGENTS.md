@@ -210,12 +210,15 @@ outline (`outline: none`).
 ## Guestbook
 
 `/guestbook` stores notes in its own D1 database, `nimbus-guestbook`, bound as `GUESTBOOK` (schema in
-`migrations/guestbook/`). A public note stays hidden until approved. A secret note (`private = 1`) is
+`migrations/guestbook/`). A public note goes live at once, unless
+`src/lib/server/moderation.ts` finds a link, contact details, spam, or an abusive word. Then it waits
+for approval. Criticism is not a reason to hold a note. A secret note (`private = 1`) is
 only for the maintainer, and the schema refuses to approve it. Notes are untrusted input, so never
 render them with `{@html}` and always bind values in SQL.
 
 For local development, run `bunx wrangler d1 migrations apply nimbus-guestbook --local` once. To review
-notes, run this in the D1 console of the Cloudflare dashboard. Delete a row to reject it.
+held notes, run this in the D1 console of the Cloudflare dashboard. Set `approved = 0` to take a note
+down, or delete the row.
 
 ```sql
 SELECT id, private, name, message FROM guestbook WHERE approved = 0;
