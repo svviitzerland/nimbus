@@ -5,6 +5,14 @@ All notable changes to Nimbus are documented here. The format is based on
 [Semantic Versioning](https://semver.org), and entries below this point are generated
 automatically from [Conventional Commits](https://www.conventionalcommits.org).
 
+## [0.0.7](https://github.com/svviitzerland/nimbus/compare/v0.0.6...v0.0.7) (2026-12-23)
+
+
+### Features
+
+* add a sticky note guestbook with secret notes ([3bb2b5a](https://github.com/svviitzerland/nimbus/commit/3bb2b5a53f78d45e781ff36da1ee927ebd9add39))
+* publish guestbook notes right away ([9c4b8bc](https://github.com/svviitzerland/nimbus/commit/9c4b8bc8cb6ada41c77e1e58f0c458dee84437b2))
+
 ## [0.0.6](https://github.com/svviitzerland/nimbus/compare/v0.0.5...v0.0.6) (2026-12-22)
 
 
