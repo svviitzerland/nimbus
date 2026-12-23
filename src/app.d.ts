@@ -20,7 +20,6 @@ declare global {
 		// interface PageState {}
 		interface Platform {
 			env: {
-				DB: D1Database;
 				GUESTBOOK: D1Database;
 				GUESTBOOK_LIMIT?: { limit(options: { key: string }): Promise<{ success: boolean }> };
 			};

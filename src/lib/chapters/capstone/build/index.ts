@@ -7,7 +7,7 @@ export const build: Lesson = {
 	id: 'build',
 	mood: 'excited',
 	moods: ['excited', 'idea', 'happy'],
-	reactionMood: { picked: 'excited', subscribed: 'happy' },
+	reactionMood: { picked: 'excited' },
 	stage: CapstoneStage,
 	text: { id, en }
 };
