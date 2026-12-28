@@ -368,6 +368,9 @@ result) instead of a full language course.
       (Chapter 1, API sub section).
 - [x] **Sessions, cookies, and tokens**. After you log in, the server remembers you with a session
       cookie or a token (JWT). Stage: log in, browse, then delete the cookie and get logged out.
+- [x] **CORS**. The browser keeps a page from reading another origin's answers unless the server
+      allows it. Stage: request products from an API on another origin, see the answer withheld, set
+      the header, get a DELETE through its preflight, and confirm an outside page stays blocked.
 - [x] **Backend frameworks**. Laravel, Express, Django, Spring, and what they handle for you
       (routing, database access, security). Stage: the same order endpoint by hand versus in a
       framework.

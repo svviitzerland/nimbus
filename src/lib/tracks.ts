@@ -144,6 +144,7 @@ const GENERAL: { id: string; en: string; keys: string[] }[] = [
 			'foundations/apiWebsocket',
 			'foundations/apiWebhook',
 			'web/auth',
+			'web/cors',
 			'web/backend-frameworks',
 			'web/config-secrets',
 			'web/jobs',

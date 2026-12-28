@@ -198,6 +198,7 @@ export const modules: Module[] = [
 		'foundations/apiWebsocket',
 		'foundations/apiWebhook',
 		'web/auth',
+		'web/cors',
 		'web/backend-frameworks',
 		'web/config-secrets',
 		'web/jobs',

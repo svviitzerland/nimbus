@@ -18,6 +18,7 @@ import { rendering } from './rendering';
 import { buildTools } from './build-tools';
 import { backendWhat } from './backend-what';
 import { auth } from './auth';
+import { cors } from './cors';
 import { backendFrameworks } from './backend-frameworks';
 import { configSecrets } from './config-secrets';
 import { jobs } from './jobs';
@@ -65,6 +66,7 @@ export const webChapter: Chapter = {
 		testing,
 		backendWhat,
 		auth,
+		cors,
 		backendFrameworks,
 		configSecrets,
 		jobs,
@@ -105,6 +107,7 @@ export const webChapter: Chapter = {
 				'<b>Build tools</b>',
 				'<b>Apa itu backend</b>',
 				'<b>Session, cookie, dan token</b>',
+				'<b>CORS</b>',
 				'<b>Framework backend</b>',
 				'<b>Config dan rahasia</b>',
 				'<b>Queue dan background job</b>',
@@ -147,6 +150,7 @@ export const webChapter: Chapter = {
 				'<b>Build tools</b>',
 				'<b>What is a backend</b>',
 				'<b>Sessions, cookies, and tokens</b>',
+				'<b>CORS</b>',
 				'<b>Backend frameworks</b>',
 				'<b>Config and secrets</b>',
 				'<b>Queues and background jobs</b>',
