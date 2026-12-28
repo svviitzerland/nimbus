@@ -819,9 +819,13 @@ The ways to run code, and running it well without overpaying.
       branch (Network, Web, Cloud & DevOps, Security, or AI & ML), hears what is deeper inside it,
       and steps in. The pick becomes their track. Stage: the branch cards with progress per branch.
 - [x] **Pick a provider**. The last stop of the Cloud & DevOps track only. Choose AWS, Google Cloud,
-      or Azure for the provider branch, and leave an email to hear when it ships.
+      or Azure, then jump into that provider's overview lesson.
 
-# Provider branch (Cabang Provider, inside Cloud & DevOps) [planned]
+# Provider branch (Cabang Provider, inside Cloud & DevOps)
+
+One overview lesson per provider is shipped (`providers/aws`, `providers/gcp`, `providers/azure`),
+each one matching the cloud concepts to that provider's service names. The full tracks below are
+still planned.
 
 A branch at the end of the Cloud & DevOps track, not part of From Zero. Each provider re applies the
 cloud concepts using that provider's real services, side by side so the learner sees the same idea

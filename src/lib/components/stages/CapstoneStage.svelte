@@ -15,15 +15,10 @@
 
 	function pick(k: string) {
 		picked = k;
-		onstate?.('picked');
+		onstate?.(k);
 		if (!done) {
 			done = true;
 			oncomplete?.();
-		}
-		try {
-			localStorage.setItem('nimbus-track', k);
-		} catch {
-			/* storage may be unavailable, the pick still counts */
 		}
 	}
 </script>
@@ -32,21 +27,18 @@
 	<!-- pick the provider you want to learn first -->
 	<div class="cards">
 		<button type="button" class="prov" class:on={picked === 'aws'} onclick={() => pick('aws')}>
-			<span class="soon">{tx.comingSoon}</span>
 			<span class="mark"><ProviderLogo id="aws" size={26} /></span>
 			<b>{tx.providers[0].name}</b>
 			<span class="psub">{tx.providers[0].sub}</span>
 			{#if picked === 'aws'}<span class="pickedtag">{tx.pickedTag}</span>{/if}
 		</button>
 		<button type="button" class="prov" class:on={picked === 'gcp'} onclick={() => pick('gcp')}>
-			<span class="soon">{tx.comingSoon}</span>
 			<span class="mark"><ProviderLogo id="gcp" size={26} /></span>
 			<b>{tx.providers[1].name}</b>
 			<span class="psub">{tx.providers[1].sub}</span>
 			{#if picked === 'gcp'}<span class="pickedtag">{tx.pickedTag}</span>{/if}
 		</button>
 		<button type="button" class="prov" class:on={picked === 'azure'} onclick={() => pick('azure')}>
-			<span class="soon">{tx.comingSoon}</span>
 			<span class="mark"><ProviderLogo id="azure" size={26} /></span>
 			<b>{tx.providers[2].name}</b>
 			<span class="psub">{tx.providers[2].sub}</span>
@@ -84,21 +76,6 @@
 	.prov.on {
 		border-color: #2e6fe0;
 		box-shadow: 0 0 0 4px rgba(46, 111, 224, 0.14);
-	}
-	.soon {
-		position: absolute;
-		top: -8px;
-		left: 50%;
-		transform: translateX(-50%);
-		border-radius: 999px;
-		background: #dd9e36;
-		color: #fff;
-		font-size: 7.5px;
-		font-weight: 800;
-		padding: 2px 8px;
-		white-space: nowrap;
-		text-transform: uppercase;
-		letter-spacing: 0.04em;
 	}
 	.mark {
 		display: flex;
@@ -184,9 +161,6 @@
 		}
 		.psub {
 			font-size: 9.5px;
-		}
-		.soon {
-			font-size: 9px;
 		}
 		.pickedtag {
 			font-size: 9px;
