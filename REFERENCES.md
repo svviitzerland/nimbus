@@ -181,6 +181,14 @@ Links verified June 2026.
   messages. Compared with AWS
   [What is pub/sub messaging](https://aws.amazon.com/what-is/pub-sub-messaging/). Timings in the
   lesson are simplified teaching values.
+- **Dead letter queue.** Amazon SQS
+  [dead letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html),
+  for the attempt limit and redrive, and RabbitMQ
+  [dead letter exchanges](https://www.rabbitmq.com/docs/dlx).
+- **Circuit breaker.** Microsoft
+  [Circuit Breaker pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker)
+  and Martin Fowler [CircuitBreaker](https://martinfowler.com/bliki/CircuitBreaker.html), for the
+  closed, open, and half open states. Limits in the lesson are teaching values.
 - **Serverless.** AWS [What is Lambda](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
   and the [product page](https://aws.amazon.com/lambda/).
 - **Monitoring.** AWS Well-Architected

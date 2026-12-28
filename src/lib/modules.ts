@@ -201,7 +201,8 @@ export const modules: Module[] = [
 		'web/backend-frameworks',
 		'web/config-secrets',
 		'web/jobs',
-		'web/pubsub'
+		'web/pubsub',
+		'web/dead-letter'
 	]),
 	m('database', 'Database', 'Database', [
 		'web/sql',
@@ -242,6 +243,7 @@ export const modules: Module[] = [
 		'traffic/reverse-proxy',
 		'traffic/load-balancer',
 		'web/rate-limit',
+		'web/circuit-breaker',
 		'traffic/scaling',
 		'traffic/auto-scaling',
 		'traffic/cdn'

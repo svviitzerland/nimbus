@@ -22,6 +22,8 @@ import { backendFrameworks } from './backend-frameworks';
 import { configSecrets } from './config-secrets';
 import { jobs } from './jobs';
 import { pubsub } from './pubsub';
+import { deadLetter } from './dead-letter';
+import { circuitBreaker } from './circuit-breaker';
 import { sql } from './sql';
 import { sqlCommands } from './sql-commands';
 import { relations } from './relations';
@@ -69,6 +71,7 @@ export const webChapter: Chapter = {
 		configSecrets,
 		jobs,
 		pubsub,
+		deadLetter,
 		sql,
 		sqlCommands,
 		relations,
@@ -82,7 +85,8 @@ export const webChapter: Chapter = {
 		deploySite,
 		mobileApps,
 		pwa,
-		rateLimit
+		rateLimit,
+		circuitBreaker
 	],
 	summary: {
 		id: {
@@ -109,6 +113,7 @@ export const webChapter: Chapter = {
 				'<b>Config dan rahasia</b>',
 				'<b>Queue dan background job</b>',
 				'<b>Pub/sub dan event</b>',
+				'<b>Dead letter queue</b>',
 				'<b>Apa itu SQL</b>',
 				'<b>Jenis perintah SQL</b>',
 				'<b>Relasi dan JOIN</b>',
@@ -122,7 +127,8 @@ export const webChapter: Chapter = {
 				'<b>Deploy situs</b>',
 				'<b>Native dan cross platform</b>',
 				'<b>Apa itu PWA</b>',
-				'<b>Rate limiting</b>'
+				'<b>Rate limiting</b>',
+				'<b>Circuit breaker</b>'
 			],
 			nextNote: 'Lanjutkan jalurmu dari menu, atau pilih jalur lain.',
 			restart: 'Ulangi dari awal'
@@ -151,6 +157,7 @@ export const webChapter: Chapter = {
 				'<b>Config and secrets</b>',
 				'<b>Queues and background jobs</b>',
 				'<b>Pub/sub and events</b>',
+				'<b>Dead letter queue</b>',
 				'<b>What is SQL</b>',
 				'<b>Kinds of SQL commands</b>',
 				'<b>Relations and JOIN</b>',
@@ -164,7 +171,8 @@ export const webChapter: Chapter = {
 				'<b>Deploying a site</b>',
 				'<b>Native and cross platform</b>',
 				'<b>What is a PWA</b>',
-				'<b>Rate limiting</b>'
+				'<b>Rate limiting</b>',
+				'<b>Circuit breaker</b>'
 			],
 			nextNote: 'Carry on with your track from the menu, or pick another one.',
 			restart: 'Start over'

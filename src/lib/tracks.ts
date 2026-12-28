@@ -147,7 +147,8 @@ const GENERAL: { id: string; en: string; keys: string[] }[] = [
 			'web/backend-frameworks',
 			'web/config-secrets',
 			'web/jobs',
-			'web/pubsub'
+			'web/pubsub',
+			'web/dead-letter'
 		]
 	},
 	{
@@ -229,6 +230,7 @@ const GENERAL: { id: string; en: string; keys: string[] }[] = [
 			'traffic/reverse-proxy',
 			'traffic/load-balancer',
 			'web/rate-limit',
+			'web/circuit-breaker',
 			'traffic/scaling',
 			'traffic/auto-scaling',
 			'traffic/cdn',

@@ -378,6 +378,9 @@ result) instead of a full language course.
       subscribing service (email, stock, analytics) gets its own copy. Stage: place orders with
       direct calls and with a topic, turn a service off and back on to watch it catch up, and add
       a new subscriber without touching the backend.
+- [x] **Dead letter queue**. A job that can never succeed is set aside after a few attempts so it
+      stops blocking the rest. Stage: watch one broken email hold up an ordered queue, set an attempt
+      limit, then fix the job and send it back.
 
 ## Database
 
@@ -747,6 +750,9 @@ Serve many users at once without falling over.
 - [x] **Rate limiting**. Each client gets a token bucket, and requests over the limit get 429 Too
       Many Requests with Retry-After. Stage: flood the API with a bot, with and without a limit, and
       see whether a normal visitor still gets 200 OK.
+- [x] **Circuit breaker**. After several failures in a row, calls to a broken service are refused
+      right away, then one trial call checks whether it is back. Stage: place orders while payment is
+      down with and without a breaker, compare the waiting time, and let it recover.
 - [x] **Scaling**. Vertical (a bigger machine) versus horizontal (more machines), and the trade
       offs. Stage: a growing workload; upgrade one box versus add more boxes.
 - [x] **Auto scaling**. Add and remove capacity automatically as demand rises and falls. Stage: a
