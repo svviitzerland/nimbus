@@ -14,5 +14,9 @@ jobs:
         with:
           bun-version: latest
       - run: bun install --frozen-lockfile
+      - run: bun run lint
       - run: bun run check
+      - run: bun run check:curriculum
+      - run: bun run test:lessons
+      - run: bun run test:guestbook
       - run: bun run build

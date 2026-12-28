@@ -86,6 +86,13 @@ for (const [code, pts] of Object.entries(routes)) {
 	console.log(
 		`${code}: ${Math.round(total)} km | on cable (<=60km): ${pctNear.toFixed(0)}% | close (<=150km): ${pctClose.toFixed(0)}%`
 	);
-	if (far.length) console.log(`  off-cable points (expected land hops): ${far.map((f) => `[${f[0]},${f[1]}]`).join(' ')}`);
+	if (far.length)
+		console.log(
+			`  off-cable points (expected land hops): ${far.map((f) => `[${f[0]},${f[1]}]`).join(' ')}`
+		);
 }
-console.log(allGood ? '\nOK: every route stays close to real cables.' : '\nWARN: a route strays from the cable network.');
+console.log(
+	allGood
+		? '\nOK: every route stays close to real cables.'
+		: '\nWARN: a route strays from the cable network.'
+);

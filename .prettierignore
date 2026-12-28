@@ -10,3 +10,10 @@ bun.lockb
 
 # Preserve the pinned upstream calculator source
 src/lib/components/labs/vendor/cvss40.js
+
+# Written by release-please
+CHANGELOG.md
+
+# Generated map output, see scripts/generate-*.mjs
+src/lib/components/WorldMap.svelte
+src/lib/data/*.json
