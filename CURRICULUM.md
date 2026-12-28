@@ -302,6 +302,9 @@ and error messages, on the same nimbus office.
       the way. Stage: ping nimbus.com, then traceroute it and see each hop light up on a map.
 - [x] **What is Wireshark** (opt). Capture real traffic and read it layer by layer.
       Stage: capture a page load and click each packet to see its layers (ties back to Layers).
+- [x] **SNMP and syslog** (opt). A monitoring server polls devices for counters, and devices send
+      log lines with a severity. Stage: poll four devices twice, compare the change instead of the
+      total, filter the log to errors, and name the device behind a dropping network.
 - [x] **Network troubleshooting**. Troubleshoot bottom up, cable, WiFi, IP, gateway, DNS, then the
       site. Stage: a broken setup with one hidden fault, the learner runs checks until it is found.
 

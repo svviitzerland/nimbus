@@ -212,6 +212,7 @@ Coverage was checked against the primary roadmap diagrams for
 The lesson sequence remains a Nimbus beginner sequence rather than a copy of the diagrams.
 
 - **Data centers.** AWS [What is a data center](https://aws.amazon.com/what-is/data-center/), for physical facilities, racks, power, cooling, and networking. Timing and heat in the lesson are explicitly simplified teaching values.
+- **SNMP and syslog.** IETF [RFC 3411](https://www.rfc-editor.org/rfc/rfc3411.html) for the SNMP management framework and its security goals, and [RFC 5424](https://www.rfc-editor.org/rfc/rfc5424.html) for the syslog protocol and its eight severity levels. Device readings and log lines in the lesson are fictional.
 - **Burp Suite.** PortSwigger [Working with HTTP messages in Repeater](https://portswigger.net/burp/documentation/desktop/tools/repeater/http-messages). The lesson reproduces capture, forward, edit, resend, and comparison locally.
 - **Object authorization.** OWASP [IDOR Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html), for server permission checks on each requested object.
 - **Forms.** MDN [Client side form validation](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation), including why server validation remains necessary.

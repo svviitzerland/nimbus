@@ -266,6 +266,7 @@ const GENERAL: { id: string; en: string; keys: string[] }[] = [
 			'netlab/cisco-ssh',
 			'network/ping',
 			'network/wireshark',
+			'network/snmp-syslog',
 			'network/troubleshoot'
 		]
 	},

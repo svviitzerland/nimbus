@@ -150,6 +150,7 @@ export const modules: Module[] = [
 	m('net-tools', 'Troubleshooting', 'Troubleshooting', [
 		'network/ping',
 		'network/wireshark',
+		'network/snmp-syslog',
 		'network/troubleshoot'
 	]),
 
