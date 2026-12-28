@@ -478,6 +478,9 @@ Most servers run Linux and are driven from a terminal, so this builds on CLI vs 
 - [x] **Monitoring** (Chapter 7).
 - [x] **Centralized logging**. Every server's logs collected in one searchable place. Stage: an error on
       one of twenty servers, find it by searching the central log instead of logging in to each.
+- [x] **Distributed tracing** (opt). One request followed across every service it touches. Stage:
+      send a slow checkout, see its trace break where the trace ID is lost, join it, then find the
+      step that is slow by itself rather than waiting for others.
 - [x] **Incidents and on call**. On call, incidents, and the blameless post mortem after.
       Stage: an alarm fires, follow the runbook, fix it, and write what you learned.
 - [x] **Cost** (Chapter 7).

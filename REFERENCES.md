@@ -185,6 +185,10 @@ Links verified June 2026.
   and the [product page](https://aws.amazon.com/lambda/).
 - **Monitoring.** AWS Well-Architected
   [Operational Excellence pillar](https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/welcome.html).
+- **Distributed tracing.** OpenTelemetry
+  [Traces](https://opentelemetry.io/docs/concepts/signals/traces/), for traces, spans, and context
+  propagation, and the W3C [Trace Context](https://www.w3.org/TR/trace-context/) recommendation for
+  the `traceparent` header. Timings in the lesson are teaching values.
 - **Cost.** AWS Well-Architected
   [six pillars](https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html)
   (Cost Optimization), compared with each provider's pricing and cost tools.

@@ -279,6 +279,7 @@ export const modules: Module[] = [
 	m('operations', 'Operasi', 'Operations', [
 		'compute/monitoring',
 		'devops/logs',
+		'devops/tracing',
 		'devops/on-call',
 		'compute/cost'
 	]),

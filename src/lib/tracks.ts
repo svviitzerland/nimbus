@@ -233,7 +233,8 @@ const GENERAL: { id: string; en: string; keys: string[] }[] = [
 			'traffic/auto-scaling',
 			'traffic/cdn',
 			'compute/monitoring',
-			'devops/logs'
+			'devops/logs',
+			'devops/tracing'
 		]
 	},
 	{
