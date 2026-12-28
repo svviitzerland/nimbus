@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { onDestroy } from 'svelte';
+	import { onDestroy, tick } from 'svelte';
 	import type { LessonText } from '$lib/chapters/types';
 	import type { SupervisedText } from '$lib/chapters/ai/supervised/types';
 	import CallToActionButton from '$lib/components/CallToActionButton.svelte';
@@ -102,10 +102,40 @@
 			x: Math.max(0, Math.min(10, ((px - L) / (R - L)) * 10)),
 			y: Math.max(0, Math.min(10, ((B - py) / (B - T)) * 10))
 		};
+		dropAt(p);
+	}
+	function dropAt(p: { x: number; y: number }) {
 		drop = { ...p, ...tag(p) };
 		onstate?.('sup_guess');
 		didSup = true;
 		check();
+	}
+	let handle = $state<SVGGElement>();
+	async function dropMiddle() {
+		dropAt({ x: 5, y: 5 });
+		await tick();
+		handle?.focus();
+	}
+	// The dropped song is a focusable handle, so the whole experiment also works without a pointer
+	function nudge(e: KeyboardEvent) {
+		if (!drop) return;
+		const step = 0.5;
+		const moves: Record<string, [number, number]> = {
+			ArrowLeft: [-step, 0],
+			ArrowRight: [step, 0],
+			ArrowUp: [0, step],
+			ArrowDown: [0, -step]
+		};
+		const m = moves[e.key];
+		if (!m) return;
+		e.preventDefault();
+		const p = {
+			x: Math.max(0, Math.min(10, drop.x + m[0])),
+			y: Math.max(0, Math.min(10, drop.y + m[1]))
+		};
+		const was = drop.g;
+		drop = { ...p, ...tag(p) };
+		if (drop.g !== was) onstate?.('sup_guess');
 	}
 
 	// ---- unsupervised: k means, rings grab their closest songs then move to the middle ----
@@ -244,6 +274,8 @@
 				<p class="answer" style="color:{COLORS[drop.g]}">
 					{tx.supAnswer.replace('{label}', tx.genres[drop.g])}
 				</p>
+			{:else}
+				<CallToActionButton onclick={dropMiddle}>{tx.dropBtn}</CallToActionButton>
 			{/if}
 			<p class="hint">{tx.supHint}</p>
 		{:else}
@@ -271,13 +303,12 @@
 		{/if}
 	</div>
 
-	<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions -->
 	<svg
 		bind:this={svg}
 		class="chart"
 		class:tap={mode === 'sup'}
 		viewBox="0 0 220 196"
-		role="img"
+		role={mode === 'sup' && drop ? 'group' : 'img'}
 		aria-label={tx.title}
 		onclick={place}
 	>
@@ -302,14 +333,27 @@
 		{/each}
 
 		{#if mode === 'sup' && drop}
-			<circle
-				class="new ring"
-				cx={sx(drop.x)}
-				cy={sy(drop.y)}
-				r="11"
-				style="stroke:{COLORS[drop.g]}"
-			/>
-			{@render note(drop.x, drop.y, COLORS[drop.g], true)}
+			<g
+				bind:this={handle}
+				class="song"
+				role="slider"
+				tabindex="0"
+				aria-label={tx.newSong}
+				aria-valuemin={0}
+				aria-valuemax={10}
+				aria-valuenow={drop.x}
+				aria-valuetext="{tx.genres[drop.g]}, {drop.x.toFixed(1)}, {drop.y.toFixed(1)}"
+				onkeydown={nudge}
+			>
+				<circle
+					class="new ring"
+					cx={sx(drop.x)}
+					cy={sy(drop.y)}
+					r="11"
+					style="stroke:{COLORS[drop.g]}"
+				/>
+				{@render note(drop.x, drop.y, COLORS[drop.g], true)}
+			</g>
 		{/if}
 
 		{#if mode === 'unsup'}
@@ -467,6 +511,13 @@
 	}
 	.ring.new {
 		stroke-opacity: 0.5;
+	}
+	.song {
+		outline: none;
+	}
+	.song:focus-visible .ring {
+		stroke-opacity: 1;
+		stroke-width: 3.5;
 	}
 	.centre {
 		transition: transform 0.55s cubic-bezier(0.3, 0.7, 0.2, 1);

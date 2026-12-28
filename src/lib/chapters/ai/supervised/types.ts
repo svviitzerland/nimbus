@@ -6,6 +6,7 @@ export interface SupervisedText extends LessonText {
 	genres: [string, string, string]; // chill, dance, rock, the tags people gave the songs
 	xAxis: string; // tempo, slow to fast
 	yAxis: string; // energy, calm to loud
+	dropBtn: string; // drops a new song in the middle, for keyboards too
 	supHint: string; // tap to drop a new song
 	supAnswer: string; // template with {label}, what the nearest songs say
 	newSong: string; // aria label for the dropped song
