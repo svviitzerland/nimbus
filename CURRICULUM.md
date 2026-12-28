@@ -224,6 +224,9 @@ of the roadmap.sh Cyber Security and DevOps roadmaps, plus a hands on router lab
       link and watch routers find a new way on their own, then the story of a real BGP outage.
 - [x] **What is a VLAN**. One physical switch split into separate virtual networks,
       so guests never see the finance team. Stage: colour ports by VLAN and test who can reach whom.
+- [x] **Spanning tree (STP)** (opt). A backup cable between switches creates a loop, and STP blocks
+      one path until it is needed. Stage: cause a broadcast storm with three switches, stop it with
+      STP, then unplug a cable and watch the spare one take over.
 - [x] **Network protocols**. HTTP for web, SMTP and IMAP for email, FTP and SFTP for files, SSH for
       remote login, each with its own port. Stage: send an email and a file and open a site, and
       see each protocol travel through its own door (ties back to Port).

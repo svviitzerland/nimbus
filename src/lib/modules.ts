@@ -108,6 +108,7 @@ export const modules: Module[] = [
 		'network/routing',
 		'network/dynamic-routing',
 		'network/vlan',
+		'network/stp',
 		'network/protocols'
 	]),
 	m('capacity', 'Kapasitas', 'Capacity', [

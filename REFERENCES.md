@@ -226,6 +226,11 @@ Private WiFi addresses and local neighbor discovery
 - [Apple, private WiFi addresses](https://support.apple.com/en-us/102509)
 - [IETF, ARP specification](https://www.rfc-editor.org/rfc/rfc826.html)
 
+Switch loops and spanning tree
+
+- [Cisco, Understand and Tune Spanning Tree Protocol Timers](https://www.cisco.com/c/en/us/support/docs/lan-switching/spanning-tree-protocol/19120-122.html)
+- [Cisco, Understand Rapid Spanning Tree Protocol](https://www.cisco.com/c/en/us/support/docs/lan-switching/spanning-tree-protocol/24062-146.html)
+
 ### Security foundations and terminology, November 2026
 
 - **OWASP.** [About OWASP](https://owasp.org/about), [Top 10 2025](https://top10.owasp.org/2025/), [ASVS](https://asvs.owasp.org/), and [WSTG](https://owasp.org/projects/web-security-testing-guide). The lesson uses the 2025 category order and distinguishes awareness, verification requirements, and testing guidance.

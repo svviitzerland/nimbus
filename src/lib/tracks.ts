@@ -243,6 +243,7 @@ const GENERAL: { id: string; en: string; keys: string[] }[] = [
 			'networking/vpc',
 			'networking/firewall',
 			'network/vlan',
+			'network/stp',
 			'network/vpn',
 			'network/wifi-security'
 		]

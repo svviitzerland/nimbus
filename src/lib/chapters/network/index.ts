@@ -15,6 +15,7 @@ import { routing } from './routing';
 import { dynamicRouting } from './dynamic-routing';
 import { qos } from './qos';
 import { vlan } from './vlan';
+import { stp } from './stp';
 import { vpn } from './vpn';
 import { wifiSecurity } from './wifi-security';
 import { ping } from './ping';
@@ -46,6 +47,7 @@ export const networkChapter: Chapter = {
 		dynamicRouting,
 		qos,
 		vlan,
+		stp,
 		vpn,
 		wifiSecurity,
 		ping,
@@ -72,6 +74,7 @@ export const networkChapter: Chapter = {
 				'<b>Routing dinamis</b>',
 				'<b>Apa itu QoS</b>',
 				'<b>Apa itu VLAN</b>',
+				'<b>Spanning tree (STP)</b>',
 				'<b>Apa itu VPN</b>',
 				'<b>Keamanan WiFi</b>',
 				'<b>Ping dan traceroute</b>',
@@ -100,6 +103,7 @@ export const networkChapter: Chapter = {
 				'<b>Dynamic routing</b>',
 				'<b>What is QoS</b>',
 				'<b>What is a VLAN</b>',
+				'<b>Spanning tree (STP)</b>',
 				'<b>What is a VPN</b>',
 				'<b>WiFi security</b>',
 				'<b>Ping and traceroute</b>',
